@@ -1,0 +1,41 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/TopHeader.Master" AutoEventWireup="true" CodeBehind="MenuHeader.master.cs" Inherits="Transaction_Of_Banking.MenuHeader" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+	<style>
+		.nav-item{
+			padding:6px 40px;
+			color:white;
+		}
+		.nav-item-balance{
+			padding-left:60px;
+			margin-top:10px;
+		    
+		}
+		.nav-item-balance-val{
+			margin-right:180px;
+			color:white;
+		}
+		.nav-item-logout{
+			padding-right:35px;
+		}
+		    
+		
+	</style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+	<div align="center" style="background-color:gray;width:auto;height:30px;">
+		<asp:HyperLink ID="HyperLink2" runat="server" CssClass="nav-item" NavigateUrl="Beneficiary.aspx">Beneficiary Management</asp:HyperLink>
+		<asp:HyperLink ID="HyperLink3" runat="server" CssClass="nav-item" NavigateUrl="OwnTransaction.aspx">Own Bank Transaction</asp:HyperLink>
+		<asp:HyperLink ID="HyperLink4" runat="server" CssClass="nav-item" NavigateUrl="OtherBankTransaction.aspx">Other Bank Transactiont</asp:HyperLink>
+		<asp:HyperLink ID="HyperLink5" runat="server" CssClass="nav-item" NavigateUrl="MobileTopUp.aspx">Mobile Top Up</asp:HyperLink>
+		
+		
+		
+		
+        <asp:Label ID="Label1" runat="server" Text="Balance:" CssClass="nav-item-balance" Font-Bold="true" ForeColor="White"></asp:Label>
+		<asp:Label ID="lbBalance" runat="server" CssClass="nav-item-balance-val" Font-Bold="true" BorderColor="Yellow" ForeColor="White"></asp:Label>
+		
+        <asp:Button ID="BtnLogout" runat="server" Text="Logout" CssClass="nav-item-logout" ForeColor="White" CausesValidation="false" BackColor="Red"
+			height="26px" Onclick="BtnLogout_Click" Width="79px"/>
+	</div>
+	<asp:ContentPlaceHolder ID="ContentPH" runat="server"></asp:ContentPlaceHolder>
+	</asp:Content>
